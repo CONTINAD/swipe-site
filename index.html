@@ -4,33 +4,52 @@
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Swipe</title>
+    <title>Swipe: real coins, paper money</title>
+    <meta name="description" content="Swipe through live coins one at a time. Left skips, right buys with paper dollars at the real price. No wallet, no sign-up." />
+    <link rel="canonical" href="https://continad.github.io/swipe-site/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Swipe" />
+    <meta property="og:url" content="https://continad.github.io/swipe-site/" />
+    <meta property="og:title" content="Real coins. Paper money." />
+    <meta property="og:description" content="Swipe through live coins one at a time. Left skips, right buys with paper dollars at the real price." />
+    <meta property="og:image" content="https://continad.github.io/swipe-site/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Swipe. Real coins. Paper money." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Real coins. Paper money." />
+    <meta name="twitter:description" content="Swipe through live coins one at a time. Left skips, right buys with paper dollars at the real price." />
+    <meta name="twitter:image" content="https://continad.github.io/swipe-site/og.png" />
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
-      /* These styles make the body full-height */
       html,
       body {
         height: 100%;
+        background: #0b0b0c;
       }
-      /* These styles disable body scrolling if you are using <ScrollView> */
       body {
         overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
       }
-      /* These styles make the root element full-height */
       #root {
         display: flex;
         height: 100%;
         flex: 1;
       }
+      /* thin, quiet scrollbars in the desktop panels */
+      @media (min-width: 700px) {
+        * { scrollbar-width: thin; scrollbar-color: rgba(237, 237, 234, 0.18) transparent; }
+      }
+      :focus-visible { outline: 2px solid #ededea; outline-offset: 2px; }
     </style>
   <meta name="theme-color" content="#0B0B0C">
 <link rel="icon" href="/swipe-site/favicon.ico"/></head>
 
   <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
+    <noscript>You need to enable JavaScript to run Swipe.</noscript>
     <div id="root"></div>
-  <script src="/swipe-site/_expo/static/js/web/index-8a8d2f6de795ee66969f9829e402ed8a.js" defer></script>
+  <script src="/swipe-site/_expo/static/js/web/index-956c2d68ab14ca5d736b69c0a0634b35.js" defer></script>
 </body>
 </html>
